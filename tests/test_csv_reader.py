@@ -4,12 +4,7 @@ import pytest
 
 from app.exceptions import FileAccessError
 from app.readers.csv_reader import CSVReader
-
-
-def create_csv_file(tmp_path: Path, name: str, content: str) -> Path:
-    file_path = tmp_path / name
-    file_path.write_text(content, encoding="utf-8")
-    return file_path
+from tests.helpers import create_csv_file
 
 
 def test_read_files_from_single_file(tmp_path: Path) -> None:

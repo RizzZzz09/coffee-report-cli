@@ -4,29 +4,9 @@ from unittest.mock import Mock
 import pytest
 
 from app.exceptions import UnsupportedReportError
-from app.models.records import StudentExamRecord
 from app.models.report_row import ReportRow
 from app.services.report_service import ReportService
-
-
-def create_record(
-    student: str,
-    coffee_spent: float,
-    date: str = "2024-06-01",
-    sleep_hours: float = 6.0,
-    study_hours: int = 8,
-    mood: str = "норм",
-    exam: str = "Математика",
-) -> StudentExamRecord:
-    return StudentExamRecord(
-        student=student,
-        date=date,
-        coffee_spent=coffee_spent,
-        sleep_hours=sleep_hours,
-        study_hours=study_hours,
-        mood=mood,
-        exam=exam,
-    )
+from tests.helpers import create_record
 
 
 def test_build_report_returns_headers_and_rows() -> None:
