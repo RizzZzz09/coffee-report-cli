@@ -662,6 +662,18 @@ files = [
 widechars = ["wcwidth"]
 
 [[package]]
+name = "types-tabulate"
+version = "0.10.0.20260308"
+description = "Typing stubs for tabulate"
+optional = false
+python-versions = ">=3.10"
+groups = ["dev"]
+files = [
+    {file = "types_tabulate-0.10.0.20260308-py3-none-any.whl", hash = "sha256:94a9795965bc6290f844d61e8680a1270040664b88fd12014624090fd847e13c"},
+    {file = "types_tabulate-0.10.0.20260308.tar.gz", hash = "sha256:724dcb1330ffba5f46d3cf6e29f45089fccb8e85801e6e7ac9efb1195bf7bea1"},
+]
+
+[[package]]
 name = "typing-extensions"
 version = "4.15.0"
 description = "Backported and Experimental Type Hints for Python 3.9+"
@@ -693,5 +705,5 @@ python-discovery = ">=1"
 
 [metadata]
 lock-version = "2.1"
-python-versions = ">=3.12"
-content-hash = "7557e318c035f31262058b2f400273ff1a6ff34a1590573efc197c54f6fb8596"
+python-versions = ">=3.12,<3.13"
+content-hash = "9175ac853bbfbe203205a1a85189b4aa292442a3b64aa3501bea48fe085c1b31"
